@@ -1,0 +1,8 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "builds": [{ "src": "pumble_cron_job.js", "use": "@vercel/node" }],
+  "crons": [
+    { "path": "/pumble_cron_job.js", "schedule": "30 12 * * *" },
+    { "path": "/pumble_cron_job.js", "schedule": "32 12 * * *" }
+  ]
+}
